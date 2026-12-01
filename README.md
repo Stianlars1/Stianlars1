@@ -2,7 +2,7 @@ I'm Stian, a developer in Norway. I build web apps for a living.
 
 ### Web & developer tools
 
-[**Tinify**](https://tinify.dev) - Compress, resize, crop and convert images.  
+[**Smally**](https://smally.app) - Compress, resize, crop and convert images.  
 [**React Glaze**](https://react-glaze.app) - Liquid glass for React. Experimental.  
 [**CSS Variables Assistant**](https://www.css-variables-assistant.dev) - CSS variable values in JetBrains.  
 [**PxPeek**](https://www.pxpeek.com) - Relative CSS units, translated to pixels.
